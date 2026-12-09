@@ -1,3 +1,5 @@
+> **Moved.** This guard is now `entropy` in [appsec-gates](https://github.com/Unskilled0ne/appsec-gates), alongside the other application-security guards and an AST scanner. This repository is archived.
+
 # entropy
 
 **Security tokens from a CSPRNG, not a predictable PRNG — proven both ways in CI by actually predicting the PRNG.**
